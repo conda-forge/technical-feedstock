@@ -2,7 +2,8 @@ schema_version: 1
 
 context:
   name: technical
-  version: "1.7.0"
+  version: "1.8.0"
+  python_min: "3.12"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +11,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/technical-${{ version }}.tar.gz
-  sha256: dedf00e1c91e6618e0577b89698013eda5af4c6a88b66c31a49c8c3da3d3095c
+  sha256: 33fd236c0340ab744292843c4b42dd7fd1ca1d5b034028a537ad8550429bb70a
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
